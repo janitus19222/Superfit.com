@@ -1,1 +1,1 @@
-# Superfit.com
+# Superfit
