@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SuperFit – Gimnàs a Igualada</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111111;--panel:#1b1b1b;--ink:#ffffff;--muted:#c9c9c9;--gold:#FFB000;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111111;--panel:#1b1b1b;--ink:#ffffff;--muted:#c9c9c9;--gold:#FFB000}}
+:root[data-theme="dark"]{--bg:#111111;--panel:#1b1b1b;--ink:#ffffff;--muted:#c9c9c9;--gold:#FFB000}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Open Sans",Arial,sans-serif}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-style:italic;margin:0;line-height:1.02}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;max-width:1080px;margin:0 auto}
+header svg{height:44px;width:auto}
+nav{display:flex;gap:22px;font-weight:600}
+nav a{text-decoration:none}nav a:hover{color:var(--gold)}
+.hero{position:relative;overflow:hidden;padding:72px 0 96px}
+.bar{position:absolute;top:0;bottom:0;background:linear-gradient(var(--gold),#7a5200);transform:skewX(-14deg)}
+.b1{left:-60px;width:150px}.b2{left:110px;width:48px;opacity:.6}
+.hero .wrap{position:relative;padding-left:min(24vw,220px)}
+.hero h1{font-size:clamp(3.4rem,13vw,9rem);letter-spacing:.01em}
+.hero p{max-width:34ch;font-size:1.25rem;color:var(--muted);margin:20px 0 32px}
+.btn{display:inline-block;background:var(--gold);color:#111;font-weight:600;padding:15px 30px;text-decoration:none;transform:skewX(-10deg);font-size:1.05rem}
+.btn span{display:inline-block;transform:skewX(10deg)}
+.btn:hover{background:#fff}
+section{padding:72px 0}
+h2{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--panel);padding:26px;border-left:6px solid var(--gold)}
+.card h3{font-size:1.6rem;margin-bottom:10px}
+.card p{margin:0;color:var(--muted)}
+.promo{background:var(--gold);color:#111}
+.promo .wrap{display:grid;gap:18px}
+.promo h2{margin:0}
+.promo p{margin:0;max-width:56ch;font-size:1.15rem}
+.code{display:inline-block;background:#111;color:var(--gold);font:600 1.4rem "Open Sans",sans-serif;padding:8px 20px;letter-spacing:.12em;justify-self:start}
+.promo .btn{background:#111;color:var(--gold);justify-self:start}
+.promo .btn:hover{background:#fff;color:#111}
+.hours{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px}
+dt{color:var(--gold);font-weight:600}dd{margin:0}
+footer{padding:32px 24px;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid #2a2a2a}
+@media (max-width:600px){nav{display:none}.hero .wrap{padding-left:72px}.b1{width:90px}.b2{left:50px;width:20px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <a href="#inici" aria-label="SuperFit, inici">
+    <svg viewBox="0 0 470 130" role="img" aria-label="SuperFit"><polygon points="28,15 68,15 46,115 6,115" fill="#FFB000"/><polygon points="76,15 96,15 74,115 54,115" fill="#FFB000" opacity=".55"/><text x="120" y="102" font-family="Anton,Impact,sans-serif" font-size="92" font-style="italic" fill="#fff" transform="skewX(-8)">SUPERFIT</text></svg>
+  </a>
+  <nav><a href="#serveis">Serveis</a><a href="#promo">Promoció</a><a href="#contacte">Contacte</a></nav>
+</header>
+<main id="inici">
+  <div class="hero">
+    <div class="bar b1"></div><div class="bar b2"></div>
+    <div class="wrap">
+      <h1>Superfit</h1>
+      <p>El gimnàs d'Igualada per a joves que volen entrenar, millorar i gaudir de l'esport.</p>
+      <a class="btn" href="#promo"><span>Vull apuntar-me</span></a>
+    </div>
+  </div>
+
+  <section id="serveis">
+    <div class="wrap">
+      <h2>Què trobaràs a SuperFit</h2>
+      <div class="grid">
+        <div class="card"><h3>Sala de força</h3><p>Pesos lliures, barres i màquines per treballar a qualsevol nivell.</p></div>
+        <div class="card"><h3>Classes dirigides</h3><p>Sessions en grup amb monitors que et guien i et motiven.</p></div>
+        <div class="card"><h3>Entrenament personal</h3><p>Un pla adaptat als teus objectius, amb seguiment real.</p></div>
+        <div class="card"><h3>Botiga oficial</h3><p>Samarretes, ampolles, tovalloles i bosses amb la marca SuperFit.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="promo" class="promo">
+    <div class="wrap">
+      <h2>Estrena l'any en forma: matrícula gratis</h2>
+      <p>Apunta't abans del 31 de gener i t'emportes una samarreta oficial SuperFit de regal. Places limitades.</p>
+      <span class="code" aria-label="Codi SUPER26">SUPER26</span>
+      <a class="btn" href="#contacte"><span>Vull apuntar-me</span></a>
+    </div>
+  </section>
+
+  <section id="contacte">
+    <div class="wrap hours">
+      <div>
+        <h2>On som</h2>
+        <dl>
+          <dt>Ciutat</dt><dd>Igualada</dd>
+          <dt>Telèfon</dt><dd>93 000 00 00</dd>
+          <dt>Correu</dt><dd><a href="mailto:superfit@gmail.com">superfit@gmail.com</a></dd>
+          <dt>Instagram</dt><dd>@superfit</dd>
+        </dl>
+      </div>
+      <div>
+        <h2>Segueix-nos</h2>
+        <p>Rutines, reptes i promocions cada setmana a Instagram. Uneix-te a la comunitat SuperFit.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 SuperFit · www.superfit.com</footer>
+</body>
+</html>
